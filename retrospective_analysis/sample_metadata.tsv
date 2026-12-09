@@ -1,0 +1,7 @@
+sample	condition	SRA
+H21	infected	SRR40945070
+H31	infected	SRR40945069
+H42	infected	SRR40945068
+R13	uninfected	SRR40902859
+R21	uninfected	SRR40902858
+R31	uninfected	SRR40902857

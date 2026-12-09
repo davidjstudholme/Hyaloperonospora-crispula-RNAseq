@@ -1,0 +1,422 @@
+Path	Group	Provenance	Description
+01_RNAseq/00_Assembly/Galaxy163-[Trinity_on_data_138_and_data_137__Assembled_Transcripts].fasta	assemblies	historical	R31 primary Trinity transcriptome assembly (Galaxy 163)
+01_RNAseq/00_Assembly/Galaxy194-[Trinity_on_data_90_and_data_89__Assembled_Transcripts].fasta	assemblies	historical	H21 primary Trinity transcriptome assembly (Galaxy 194)
+01_RNAseq/00_Assembly/Galaxy316-[Trinity_on_data_78_and_data_77__Assembled_Transcripts].fasta	assemblies	historical	H31 primary Trinity transcriptome assembly (Galaxy 316)
+01_RNAseq/00_Assembly/Galaxy318-[Trinity_on_data_102_and_data_101__Assembled_Transcripts].fasta	assemblies	historical	H42 primary Trinity transcriptome assembly (Galaxy 318)
+01_RNAseq/00_Assembly/Galaxy320-[Trinity_on_data_114_and_data_113__Assembled_Transcripts].fasta	assemblies	historical	R13 primary Trinity transcriptome assembly (Galaxy 320)
+01_RNAseq/00_Assembly/Galaxy322-[Trinity_on_data_171_and_data_170__Assembled_Transcripts].fasta	assemblies	historical	R21 primary Trinity transcriptome assembly (Galaxy 322)
+01_RNAseq/00_Assembly/HpcReseda.contigConcat.fasta	assemblies	historical	Combined sample-prefixed primary transcriptome assembly
+01_RNAseq/00_Assembly/Schudoma/Hpc2_1.Galaxy248-[trinity_hpc2_1.Trinity.fasta].fasta	assemblies	historical	H21 alternative Trinity transcriptome assembly (Galaxy 248)
+01_RNAseq/00_Assembly/Schudoma/Hpc3_1.Galaxy249-[trinity_hpc3_1.Trinity.fasta].fasta	assemblies	historical	H31 alternative Trinity transcriptome assembly (Galaxy 249)
+01_RNAseq/00_Assembly/Schudoma/Hpc4_2.Galaxy250-[trinity_hpc4_2.Trinity.fasta].fasta	assemblies	historical	H42 alternative Trinity transcriptome assembly (Galaxy 250)
+01_RNAseq/00_Assembly/Schudoma/R1_3.Galaxy251-[trinity_reseda1_3.Trinity.fasta].fasta	assemblies	historical	R13 alternative Trinity transcriptome assembly (Galaxy 251)
+01_RNAseq/00_Assembly/Schudoma/R2_1.Galaxy252-[trinity_reseda2_1.Trinity.fasta].fasta	assemblies	historical	R21 alternative Trinity transcriptome assembly (Galaxy 252)
+01_RNAseq/00_Assembly/Schudoma/R3_1.Galaxy253-[trinity_reseda3_1.Trinity.fasta].fasta	assemblies	historical	R31 alternative Trinity transcriptome assembly (Galaxy 253)
+01_RNAseq/00_Assembly/translate_from_all_ATG.pl	assemblies	historical	Historical translation script scanning ATG-initiated ORFs on both strands
+01_RNAseq/01_NLRparser/Galaxy188-[nlrparser_output_table_of_data_184_and_data_163].txt	NLR	historical	R31 historical NLR-parser predictions for Galaxy assembly 163
+01_RNAseq/01_NLRparser/Galaxy226-[nlrparser_output_table_of_data_184_and_data_194].txt	NLR	historical	H21 historical NLR-parser predictions for Galaxy assembly 194
+01_RNAseq/01_NLRparser/Galaxy323-[nlrparser_output_table_of_data_184_and_data_316].txt	NLR	historical	H31 historical NLR-parser predictions for Galaxy assembly 316
+01_RNAseq/01_NLRparser/Galaxy324-[nlrparser_output_table_of_data_184_and_data_318].txt	NLR	historical	H42 historical NLR-parser predictions for Galaxy assembly 318
+01_RNAseq/01_NLRparser/Galaxy325-[nlrparser_output_table_of_data_184_and_data_320].txt	NLR	historical	R13 historical NLR-parser predictions for Galaxy assembly 320
+01_RNAseq/01_NLRparser/Galaxy326-[nlrparser_output_table_of_data_184_and_data_322].txt	NLR	historical	R21 historical NLR-parser predictions for Galaxy assembly 322
+01_RNAseq/01_NLRparser/Schudoma/Galaxy254-[nlrparser_output_table_of_data_184_and_data_248].txt	NLR	historical	H21 historical NLR-parser predictions for Galaxy assembly 248
+01_RNAseq/01_NLRparser/Schudoma/Galaxy257-[nlrparser_output_table_of_data_184_and_data_249].txt	NLR	historical	H31 historical NLR-parser predictions for Galaxy assembly 249
+01_RNAseq/01_NLRparser/Schudoma/Galaxy260-[nlrparser_output_table_of_data_184_and_data_250].txt	NLR	historical	H42 historical NLR-parser predictions for Galaxy assembly 250
+01_RNAseq/01_NLRparser/Schudoma/Galaxy263-[nlrparser_output_table_of_data_184_and_data_251].txt	NLR	historical	R13 historical NLR-parser predictions for Galaxy assembly 251
+01_RNAseq/01_NLRparser/Schudoma/Galaxy266-[nlrparser_output_table_of_data_184_and_data_252].txt	NLR	historical	R21 historical NLR-parser predictions for Galaxy assembly 252
+01_RNAseq/01_NLRparser/Schudoma/Galaxy269-[nlrparser_output_table_of_data_184_and_data_253].txt	NLR	historical	R31 historical NLR-parser predictions for Galaxy assembly 253
+01_RNAseq/01_NLRparser/Schudoma/Hpc2_1.NLRcontigs.fasta	NLR	historical	Historical alternative-assembly NLR candidate FASTA (Hpc2_1); identifiers do not match corresponding prediction table
+01_RNAseq/01_NLRparser/Schudoma/Hpc3_1.NLRcontigs.fasta	NLR	historical	Historical alternative-assembly NLR candidate FASTA (Hpc3_1); identifiers do not match corresponding prediction table
+01_RNAseq/01_NLRparser/Schudoma/Hpc4_2.NLRcontigs.fasta	NLR	historical	Historical alternative-assembly NLR candidate FASTA (Hpc4_2); identifiers do not match corresponding prediction table
+01_RNAseq/01_NLRparser/Schudoma/Reseda1_3.NLRcontigs.fasta	NLR	historical	Historical alternative-assembly NLR candidate FASTA (Reseda1_3); identifiers do not match corresponding prediction table
+01_RNAseq/01_NLRparser/Schudoma/Reseda2_1.NLRcontigs.fasta	NLR	historical	Historical alternative-assembly NLR candidate FASTA (Reseda2_1); identifiers do not match corresponding prediction table
+01_RNAseq/01_NLRparser/Schudoma/Reseda3_1.NLRcontigs.fasta	NLR	historical	Historical alternative-assembly NLR candidate FASTA (Reseda3_1); identifiers do not match corresponding prediction table
+01_RNAseq/03_DATA/AtProteome.fasta	reference_review	reference	Historical Arabidopsis thaliana proteome (probable TAIR10); reuse review pending
+01_RNAseq/03_DATA/Hyaloperonospora_arabidopsidis.HyaAraEmoy2_2.0.29.pep.all.fa	reference_review	reference	Historical Hyaloperonospora arabidopsidis proteome (probable Ensembl Genomes release 29); reuse review pending
+01_RNAseq/04_Mapping/ATR13_IGV.tiff	expression	historical	Historical IGV mapping image: ATR13_IGV
+01_RNAseq/04_Mapping/ATR1_IGV.tiff	expression	historical	Historical IGV mapping image: ATR1_IGV
+01_RNAseq/04_Mapping/HpcRNAseq_mappedToHpa.tiff	expression	historical	Historical IGV mapping image: HpcRNAseq_mappedToHpa
+01_RNAseq/04_Mapping/Mapping.R	expression	historical	Historical mapping and expression processing R script
+01_RNAseq/04_Mapping/againstORFs/Galaxy496-[Cufflinks_on_data_494_and_data_495__gene_expression].tabular	expression	historical	H21 historical Cufflinks expression table (Galaxy 496)
+01_RNAseq/04_Mapping/againstORFs/Galaxy502-[Cufflinks_on_data_494_and_data_501__gene_expression].tabular	expression	historical	H31 historical Cufflinks expression table (Galaxy 502)
+01_RNAseq/04_Mapping/againstORFs/Galaxy508-[Cufflinks_on_data_494_and_data_507__gene_expression].tabular	expression	historical	H42 historical Cufflinks expression table (Galaxy 508)
+01_RNAseq/04_Mapping/againstORFs/Galaxy514-[Cufflinks_on_data_494_and_data_513__gene_expression].tabular	expression	historical	R13 historical Cufflinks expression table (Galaxy 514)
+01_RNAseq/04_Mapping/againstORFs/Galaxy520-[Cufflinks_on_data_494_and_data_519__gene_expression].tabular	expression	historical	R21 historical Cufflinks expression table (Galaxy 520)
+01_RNAseq/04_Mapping/againstORFs/Galaxy526-[Cufflinks_on_data_494_and_data_525__gene_expression].tabular	expression	historical	R31 historical Cufflinks expression table (Galaxy 526)
+01_RNAseq/04_Mapping/againstORFs/uniORFs.fasta	expression	historical	Historical mapping reference with ref-prefixed ORF identifiers
+01_RNAseq/04_Mapping/againstORFs/uniORFs.gtf	expression	historical	Historical ORF mapping feature annotations
+01_RNAseq/04_Mapping/againstORFs/uniORFsummaryQuery.csv	expression	historical	Historical ORF reference associations and sample provenance
+01_RNAseq/05_ORFscan/AtProteome_Hpc21.Galaxy194_tblastn.txt	historical_BLAST	historical	H21: Arabidopsis historical TBLASTN output
+01_RNAseq/05_ORFscan/AtProteome_Hpc31.Galaxy316_tblastn.txt	historical_BLAST	historical	H31: Arabidopsis historical TBLASTN output
+01_RNAseq/05_ORFscan/AtProteome_Hpc42.Galaxy318_tblastn.txt	historical_BLAST	historical	H42: Arabidopsis historical TBLASTN output
+01_RNAseq/05_ORFscan/AtProteome_Reseda13.Galaxy320_tblastn.txt	historical_BLAST	historical	R13: Arabidopsis historical TBLASTN output
+01_RNAseq/05_ORFscan/AtProteome_Reseda21.Galaxy322_tblastn.txt	historical_BLAST	historical	R21: Arabidopsis historical TBLASTN output
+01_RNAseq/05_ORFscan/AtProteome_Reseda31.Galaxy163_tblastn.txt	historical_BLAST	historical	R31: Arabidopsis historical TBLASTN output
+01_RNAseq/05_ORFscan/HpaProteome_Hpc21.Galaxy194_tblastn.txt	historical_BLAST	historical	H21: H. arabidopsidis historical TBLASTN output
+01_RNAseq/05_ORFscan/HpaProteome_Hpc31.Galaxy316_tblastn.txt	historical_BLAST	historical	H31: H. arabidopsidis historical TBLASTN output
+01_RNAseq/05_ORFscan/HpaProteome_Hpc42.Galaxy318_tblastn.txt	historical_BLAST	historical	H42: H. arabidopsidis historical TBLASTN output
+01_RNAseq/05_ORFscan/HpaProteome_Reseda13.Galaxy320_tblastn.txt	historical_BLAST	historical	R13: H. arabidopsidis historical TBLASTN output
+01_RNAseq/05_ORFscan/HpaProteome_Reseda21.Galaxy322_tblastn.txt	historical_BLAST	historical	R21: H. arabidopsidis historical TBLASTN output
+01_RNAseq/05_ORFscan/HpaProteome_Reseda31.Galaxy163_tblastn.txt	historical_BLAST	historical	R31: H. arabidopsidis historical TBLASTN output
+01_RNAseq/05_ORFscan/Hpc21.AtORFs.fasta	ORF	historical	H21: Arabidopsis historical extracted ORF sequences
+01_RNAseq/05_ORFscan/Hpc21.AtORFs.tab	ORF	historical	H21: Arabidopsis historical ORF/hit extraction table
+01_RNAseq/05_ORFscan/Hpc21.HpaORFs.fasta	ORF	historical	H21: H. arabidopsidis historical extracted ORF sequences
+01_RNAseq/05_ORFscan/Hpc21.HpaORFs.tab	ORF	historical	H21: H. arabidopsidis historical ORF/hit extraction table
+01_RNAseq/05_ORFscan/Hpc21.blastScanAt.txt	ORF	historical	H21: Arabidopsis historical hit scan table
+01_RNAseq/05_ORFscan/Hpc21.blastScanHpa.txt	ORF	historical	H21: H. arabidopsidis historical hit scan table
+01_RNAseq/05_ORFscan/Hpc31.AtORFs.fasta	ORF	historical	H31: Arabidopsis historical extracted ORF sequences
+01_RNAseq/05_ORFscan/Hpc31.AtORFs.tab	ORF	historical	H31: Arabidopsis historical ORF/hit extraction table
+01_RNAseq/05_ORFscan/Hpc31.HpaORFs.fasta	ORF	historical	H31: H. arabidopsidis historical extracted ORF sequences
+01_RNAseq/05_ORFscan/Hpc31.HpaORFs.tab	ORF	historical	H31: H. arabidopsidis historical ORF/hit extraction table
+01_RNAseq/05_ORFscan/Hpc31.blastScanAt.txt	ORF	historical	H31: Arabidopsis historical hit scan table
+01_RNAseq/05_ORFscan/Hpc31.blastScanAt2.txt	ORF	historical	H31: Arabidopsis historical hit scan table
+01_RNAseq/05_ORFscan/Hpc31.blastScanHpc.txt	ORF	historical	H31: H. arabidopsidis historical hit scan table
+01_RNAseq/05_ORFscan/Hpc42.AtORFs.fasta	ORF	historical	H42: Arabidopsis historical extracted ORF sequences
+01_RNAseq/05_ORFscan/Hpc42.AtORFs.tab	ORF	historical	H42: Arabidopsis historical ORF/hit extraction table
+01_RNAseq/05_ORFscan/Hpc42.HpaORFs.fasta	ORF	historical	H42: H. arabidopsidis historical extracted ORF sequences
+01_RNAseq/05_ORFscan/Hpc42.HpaORFs.tab	ORF	historical	H42: H. arabidopsidis historical ORF/hit extraction table
+01_RNAseq/05_ORFscan/Hpc42.blastScanAt.txt	ORF	historical	H42: Arabidopsis historical hit scan table
+01_RNAseq/05_ORFscan/Hpc42.blastScanAt2.txt	ORF	historical	H42: Arabidopsis historical hit scan table
+01_RNAseq/05_ORFscan/Hpc42.blastScanHpc.txt	ORF	historical	H42: H. arabidopsidis historical hit scan table
+01_RNAseq/05_ORFscan/ORF.R	ORF	historical	Historical ORF extraction/selection script: ORF.R
+01_RNAseq/05_ORFscan/Reseda13.AtORFs.fasta	ORF	historical	R13: Arabidopsis historical extracted ORF sequences
+01_RNAseq/05_ORFscan/Reseda13.AtORFs.tab	ORF	historical	R13: Arabidopsis historical ORF/hit extraction table
+01_RNAseq/05_ORFscan/Reseda13.HpaORF.fasta	ORF	historical	R13: H. arabidopsidis historical extracted ORF sequences
+01_RNAseq/05_ORFscan/Reseda13.HpaORF.tab	ORF	historical	R13: H. arabidopsidis historical ORF/hit extraction table
+01_RNAseq/05_ORFscan/Reseda13.blastScanAt.txt	ORF	historical	R13: Arabidopsis historical hit scan table
+01_RNAseq/05_ORFscan/Reseda13.blastScanAt2.txt	ORF	historical	R13: Arabidopsis historical hit scan table
+01_RNAseq/05_ORFscan/Reseda13.blastScanHpa.txt	ORF	historical	R13: H. arabidopsidis historical hit scan table
+01_RNAseq/05_ORFscan/Reseda21.AtORFs.fasta	ORF	historical	R21: Arabidopsis historical extracted ORF sequences
+01_RNAseq/05_ORFscan/Reseda21.AtORFs.tab	ORF	historical	R21: Arabidopsis historical ORF/hit extraction table
+01_RNAseq/05_ORFscan/Reseda21.HpaORF.fasta	ORF	historical	R21: H. arabidopsidis historical extracted ORF sequences
+01_RNAseq/05_ORFscan/Reseda21.HpaORF.tab	ORF	historical	R21: H. arabidopsidis historical ORF/hit extraction table
+01_RNAseq/05_ORFscan/Reseda21.blastScanAt.txt	ORF	historical	R21: Arabidopsis historical hit scan table
+01_RNAseq/05_ORFscan/Reseda21.blastScanAt2.txt	ORF	historical	R21: Arabidopsis historical hit scan table
+01_RNAseq/05_ORFscan/Reseda21.blastScanHpa.txt	ORF	historical	R21: H. arabidopsidis historical hit scan table
+01_RNAseq/05_ORFscan/Reseda31.AtORFs.fasta	ORF	historical	R31: Arabidopsis historical extracted ORF sequences
+01_RNAseq/05_ORFscan/Reseda31.AtORFs.tab	ORF	historical	R31: Arabidopsis historical ORF/hit extraction table
+01_RNAseq/05_ORFscan/Reseda31.HpaORF.fasta	ORF	historical	R31: H. arabidopsidis historical extracted ORF sequences
+01_RNAseq/05_ORFscan/Reseda31.HpaORF.tab	ORF	historical	R31: H. arabidopsidis historical ORF/hit extraction table
+01_RNAseq/05_ORFscan/Reseda31.blastScanAt.txt	ORF	historical	R31: Arabidopsis historical hit scan table
+01_RNAseq/05_ORFscan/Reseda31.blastScanAt2.txt	ORF	historical	R31: Arabidopsis historical hit scan table
+01_RNAseq/05_ORFscan/Reseda31.blastScanHpa.txt	ORF	historical	R31: H. arabidopsidis historical hit scan table
+01_RNAseq/05_ORFscan/Rgene.HpcReseda.contigConcat_tblastn.txt	historical_BLAST	historical	Targeted immunity: reference historical TBLASTN output
+01_RNAseq/05_ORFscan/Rgene.ORFS.fasta	ORF	historical	Targeted immunity: reference historical extracted ORF sequences
+01_RNAseq/05_ORFscan/Rgene.ORFS.tab	ORF	historical	Targeted immunity: reference historical ORF/hit extraction table
+01_RNAseq/05_ORFscan/Rgene.blastScan.txt	ORF	historical	Targeted immunity: reference historical hit scan table
+01_RNAseq/05_ORFscan/Rgene_HpcReseda_from_tblastn.tab	ORF	historical	Targeted immunity: reference historical ORF/hit extraction table
+01_RNAseq/05_ORFscan/extract_orf.pl	ORF	historical	Historical ORF extraction/selection script: extract_orf.pl
+01_RNAseq/05_ORFscan/find_full-length_hits.pl	ORF	historical	Historical ORF extraction/selection script: find_full-length_hits.pl
+01_RNAseq/05_ORFscan/uniORFs.fasta	ORF	historical	Canonical historical catalogue of 22,428 distinct ORF nucleotide sequences
+01_RNAseq/06_ATR/ATR1s.aa.fasta	effectors	historical	Historical ATR1-like protein alignment with original headers
+01_RNAseq/06_ATR/ATR1s.aa2.fasta	effectors	historical	Historical ATR1-like protein alignment with shortened headers
+01_RNAseq/06_ATR/ATR39s.fasta	effectors	historical	Six historical ATR39-like nucleotide records
+01_RNAseq/06_ATR/ATRseqs.fasta	effectors	historical	Historical ATR1-like nucleotide sequences including reference
+01_RNAseq/06_ATR/fig1.png	effectors	historical	Historical ATR1-like alignment illustration
+01_RNAseq/08_SPanalysis/Effecto.R	effectors	historical	Historical secretome deduplication and WY selection R script
+01_RNAseq/08_SPanalysis/HpcReseda_pex_noTM_noMito_109453.fasta	effectors	historical	109,453 historical predicted secretome peptide records after filtering
+01_RNAseq/08_SPanalysis/HpcReseda_pex_noTM_noMito_109453_hmmsearch_WY-fold_output.txt	effectors	historical	Original WY HMMER search output
+01_RNAseq/08_SPanalysis/HpcReseda_pex_noTM_noMito_109453_hmmsearch_WY-fold_output2.txt	effectors	historical	Processed historical WY HMM hit records
+01_RNAseq/08_SPanalysis/LOG_making_secretome_Ronnys_ORFs.txt	effectors	historical	Historical secretome prediction and filtering log
+01_RNAseq/09_DiffExpress/Galaxy531-[htseq-count_on_data_494_and_data_495].tabular	expression	historical	H21 historical HTSeq raw ORF count table (Galaxy 531)
+01_RNAseq/09_DiffExpress/Galaxy533-[htseq-count_on_data_494_and_data_501].tabular	expression	historical	H31 historical HTSeq raw ORF count table (Galaxy 533)
+01_RNAseq/09_DiffExpress/Galaxy535-[htseq-count_on_data_494_and_data_507].tabular	expression	historical	H42 historical HTSeq raw ORF count table (Galaxy 535)
+01_RNAseq/09_DiffExpress/Galaxy537-[htseq-count_on_data_494_and_data_513].tabular	expression	historical	R13 historical HTSeq raw ORF count table (Galaxy 537)
+01_RNAseq/09_DiffExpress/Galaxy539-[htseq-count_on_data_494_and_data_519].tabular	expression	historical	R21 historical HTSeq raw ORF count table (Galaxy 539)
+01_RNAseq/09_DiffExpress/Galaxy541-[htseq-count_on_data_494_and_data_525].tabular	expression	historical	R31 historical HTSeq raw ORF count table (Galaxy 541)
+DATA_PROVENANCE.md	documentation	documentation	Historical and retrospective dataset provenance, recovery and limitations
+Hpc_AVR_R/BAK1/01_PAML/ResedaOnly/2NG.dN	BAK1_EFR	historical	Historical BAK1 PAML (Reseda only): pairwise nonsynonymous distance output
+Hpc_AVR_R/BAK1/01_PAML/ResedaOnly/2NG.dS	BAK1_EFR	historical	Historical BAK1 PAML (Reseda only): pairwise synonymous distance output
+Hpc_AVR_R/BAK1/01_PAML/ResedaOnly/2NG.t	BAK1_EFR	historical	Historical BAK1 PAML (Reseda only): pairwise distance output
+Hpc_AVR_R/BAK1/01_PAML/ResedaOnly/4fold.nuc	BAK1_EFR	historical	Historical BAK1 PAML (Reseda only): fourfold-degenerate nucleotide output
+Hpc_AVR_R/BAK1/01_PAML/ResedaOnly/BAK1.Resedahaplotypes.aaAlign.T3P.nwk.fas	BAK1_EFR	historical	Historical BAK1 PAML (Reseda only): input tree
+Hpc_AVR_R/BAK1/01_PAML/ResedaOnly/BAK1.Resedahaplotypes.aaAlign.nuc.fasta	BAK1_EFR	historical	Historical BAK1 PAML (Reseda only): codon alignment
+Hpc_AVR_R/BAK1/01_PAML/ResedaOnly/BAK1_codeml.txt	BAK1_EFR	historical	Historical BAK1 PAML (Reseda only): codeml model fitting results
+Hpc_AVR_R/BAK1/01_PAML/ResedaOnly/codemlBAK1.ctl	BAK1_EFR	historical	Historical BAK1 PAML (Reseda only): codeml control parameters
+Hpc_AVR_R/BAK1/01_PAML/ResedaOnly/lnf	BAK1_EFR	historical	Historical BAK1 PAML (Reseda only): codeml likelihood auxiliary output
+Hpc_AVR_R/BAK1/01_PAML/ResedaOnly/rst	BAK1_EFR	historical	Historical BAK1 PAML (Reseda only): codeml auxiliary results
+Hpc_AVR_R/BAK1/01_PAML/ResedaOnly/rst1	BAK1_EFR	historical	Historical BAK1 PAML (Reseda only): codeml auxiliary results
+Hpc_AVR_R/BAK1/01_PAML/ResedaOnly/rub	BAK1_EFR	historical	Historical BAK1 PAML (Reseda only): codeml run diagnostics
+Hpc_AVR_R/BAK1/01_PAML/Reseda_At/2NG.dN	BAK1_EFR	historical	Historical BAK1 PAML (Reseda plus Arabidopsis): pairwise nonsynonymous distance output
+Hpc_AVR_R/BAK1/01_PAML/Reseda_At/2NG.dS	BAK1_EFR	historical	Historical BAK1 PAML (Reseda plus Arabidopsis): pairwise synonymous distance output
+Hpc_AVR_R/BAK1/01_PAML/Reseda_At/2NG.t	BAK1_EFR	historical	Historical BAK1 PAML (Reseda plus Arabidopsis): pairwise distance output
+Hpc_AVR_R/BAK1/01_PAML/Reseda_At/4fold.nuc	BAK1_EFR	historical	Historical BAK1 PAML (Reseda plus Arabidopsis): fourfold-degenerate nucleotide output
+Hpc_AVR_R/BAK1/01_PAML/Reseda_At/BAK1.haplotypes.aaAlign.T3P.1000bt.tre	BAK1_EFR	historical	Historical BAK1 PAML (Reseda plus Arabidopsis): input tree
+Hpc_AVR_R/BAK1/01_PAML/Reseda_At/BAK1.haplotypes.aaAlign.T3P.nwk	BAK1_EFR	historical	Historical BAK1 PAML (Reseda plus Arabidopsis): input tree
+Hpc_AVR_R/BAK1/01_PAML/Reseda_At/BAK1.haplotypes.aaAlign.nuc.fas	BAK1_EFR	historical	Historical BAK1 PAML (Reseda plus Arabidopsis): codon alignment
+Hpc_AVR_R/BAK1/01_PAML/Reseda_At/BAK1_codeml.txt	BAK1_EFR	historical	Historical BAK1 PAML (Reseda plus Arabidopsis): codeml model fitting results
+Hpc_AVR_R/BAK1/01_PAML/Reseda_At/codemlBAK1.ctl	BAK1_EFR	historical	Historical BAK1 PAML (Reseda plus Arabidopsis): codeml control parameters
+Hpc_AVR_R/BAK1/01_PAML/Reseda_At/lnf	BAK1_EFR	historical	Historical BAK1 PAML (Reseda plus Arabidopsis): codeml likelihood auxiliary output
+Hpc_AVR_R/BAK1/01_PAML/Reseda_At/rst	BAK1_EFR	historical	Historical BAK1 PAML (Reseda plus Arabidopsis): codeml auxiliary results
+Hpc_AVR_R/BAK1/01_PAML/Reseda_At/rst1	BAK1_EFR	historical	Historical BAK1 PAML (Reseda plus Arabidopsis): codeml auxiliary results
+Hpc_AVR_R/BAK1/01_PAML/Reseda_At/rub	BAK1_EFR	historical	Historical BAK1 PAML (Reseda plus Arabidopsis): codeml run diagnostics
+Hpc_AVR_R/BAK1/BAK1.aaHaplotype.Summay.txt	BAK1_EFR	historical	BAK1 historical supporting record: BAK1.aaHaplotype.Summay.txt
+Hpc_AVR_R/BAK1/BAK1.haplotypes.aaAlign.T3P.1000bt.pdf	BAK1_EFR	historical	BAK1 historical tree/network representation: BAK1.haplotypes.aaAlign.T3P.1000bt.pdf
+Hpc_AVR_R/BAK1/BAK1.haplotypes.nuc.fasta	BAK1_EFR	historical	BAK1 historical sequence collection or alignment: BAK1.haplotypes.nuc.fasta
+Hpc_AVR_R/BAK1/BAK1.homologORFs.aa.fasta	BAK1_EFR	historical	BAK1 historical sequence collection or alignment: BAK1.homologORFs.aa.fasta
+Hpc_AVR_R/BAK1/BAK1.homologORFs.nuc.fasta	BAK1_EFR	historical	BAK1 historical sequence collection or alignment: BAK1.homologORFs.nuc.fasta (duplicate records retained)
+Hpc_AVR_R/BAK1/BAK1.homologs.aaAlign.nuc.fas	BAK1_EFR	historical	BAK1 historical sequence collection or alignment: BAK1.homologs.aaAlign.nuc.fas
+Hpc_AVR_R/BAK1/BAK1.phylogeny.aaAlign.aa.fasta	BAK1_EFR	historical	BAK1 historical sequence collection or alignment: BAK1.phylogeny.aaAlign.aa.fasta
+Hpc_AVR_R/BAK1/BAK1phylogeny.aaAlign.Dayhoff.1000bt.pdf	BAK1_EFR	historical	BAK1 historical tree/network representation: BAK1phylogeny.aaAlign.Dayhoff.1000bt.pdf
+Hpc_AVR_R/BAK1/BAK1phylogeny.aaAlign.Dayhoff.1000bt.tre	BAK1_EFR	historical	BAK1 historical tree/network representation: BAK1phylogeny.aaAlign.Dayhoff.1000bt.tre
+Hpc_AVR_R/BAK1/BAK1phylogeny.aaAlign.GTR.neighbornet.pdf	BAK1_EFR	historical	BAK1 historical tree/network representation: BAK1phylogeny.aaAlign.GTR.neighbornet.pdf
+Hpc_AVR_R/BAK1/BAK1phylogeny.aaAlign.T3P.1000bt.pdf	BAK1_EFR	historical	BAK1 historical tree/network representation: BAK1phylogeny.aaAlign.T3P.1000bt.pdf
+Hpc_AVR_R/BAK1/BAK1phylogeny.aaAlign.T3P.1000bt.tre	BAK1_EFR	historical	BAK1 historical tree/network representation: BAK1phylogeny.aaAlign.T3P.1000bt.tre
+Hpc_AVR_R/BAK1/BAK1phylogeny.aaAlign.nuc.fasta	BAK1_EFR	historical	BAK1 historical sequence collection or alignment: BAK1phylogeny.aaAlign.nuc.fasta
+Hpc_AVR_R/BAK1/BAK1phylogeny.aaAlign.uncorrectedP.neighbornet.pdf	BAK1_EFR	historical	BAK1 historical tree/network representation: BAK1phylogeny.aaAlign.uncorrectedP.neighbornet.pdf
+Hpc_AVR_R/BAK1/BAK1phylogeny.aaAlign.uncorrectedP.neighbornet2.pdf	BAK1_EFR	historical	BAK1 historical tree/network representation: BAK1phylogeny.aaAlign.uncorrectedP.neighbornet2.pdf
+Hpc_AVR_R/BAK1/BAK1phylogeny.fasta	BAK1_EFR	historical	BAK1 historical sequence collection or alignment: BAK1phylogeny.fasta
+Hpc_AVR_R/BAK1/H21_BAK1s.aaAlign.Dayhoff.1000bt.pdf	BAK1_EFR	historical	BAK1 historical tree/network representation: H21_BAK1s.aaAlign.Dayhoff.1000bt.pdf
+Hpc_AVR_R/BAK1/H21_BAK1s.aaAlign.Dayhoff.1000bt.tre	BAK1_EFR	historical	BAK1 historical tree/network representation: H21_BAK1s.aaAlign.Dayhoff.1000bt.tre
+Hpc_AVR_R/BAK1/H21_BAK1s.aaAlign.aa.fasta	BAK1_EFR	historical	BAK1 historical sequence collection or alignment: H21_BAK1s.aaAlign.aa.fasta
+Hpc_AVR_R/BAK1/H21_BAK1s.aaAlign.neighborNet.uncorrectedP.pdf	BAK1_EFR	historical	BAK1 historical tree/network representation: H21_BAK1s.aaAlign.neighborNet.uncorrectedP.pdf
+Hpc_AVR_R/BAK1/H21_BAK1s.aaAlign.nuc.fasta	BAK1_EFR	historical	BAK1 historical sequence collection or alignment: H21_BAK1s.aaAlign.nuc.fasta
+Hpc_AVR_R/BAK1/H21_BAK1s.aaAlign.nuc.msan	BAK1_EFR	historical	BAK1 historical sequence collection or alignment: H21_BAK1s.aaAlign.nuc.msan
+Hpc_AVR_R/BAK1/H21_BAK1s.fasta	BAK1_EFR	historical	BAK1 historical sequence collection or alignment: H21_BAK1s.fasta
+Hpc_AVR_R/BAK1/H21_BAK1s.mas	BAK1_EFR	historical	BAK1 historical sequence collection or alignment: H21_BAK1s.mas
+Hpc_AVR_R/BAK1/HpcReseda.BAK1.ORFs.fasta	BAK1_EFR	historical	BAK1 historical sequence collection or alignment: HpcReseda.BAK1.ORFs.fasta
+Hpc_AVR_R/BAK1/Reseda.EFR.homologs.aaAlign.aa.fasta	BAK1_EFR	historical	EFR historical sequence collection or alignment: Reseda.EFR.homologs.aaAlign.aa.fasta
+Hpc_AVR_R/BAK1/Reseda.EFR.homologs.nuc.fasta	BAK1_EFR	historical	EFR historical sequence collection or alignment: Reseda.EFR.homologs.nuc.fasta (truncated historical fragments retained)
+Hpc_AVR_R/BAK1/Reseda_BAK1_2.aln	BAK1_EFR	historical	BAK1 historical sequence collection or alignment: Reseda_BAK1_2.aln
+Hpc_AVR_R/BAK1/Reseda_BAK1_3.aa.fasta	BAK1_EFR	historical	BAK1 historical sequence collection or alignment: Reseda_BAK1_3.aa.fasta
+Hpc_AVR_R/BAK1/Reseda_BAK1_3_withAtBAK1.aln	BAK1_EFR	historical	BAK1 historical sequence collection or alignment: Reseda_BAK1_3_withAtBAK1.aln
+Hpc_AVR_R/BAK1/Result.xls	BAK1_EFR	historical	BAK1 historical supporting record: Result.xls
+Hpc_AVR_R/Contigs/Rgene.fasta	immunity	reference	Historical targeted immunity reference protein collection; individual origins and reuse terms require review
+Hpc_AVR_R/From_Joe/Finding_full-length_hits/HpaProteome_Hpc21.Galaxy194_tblastn.tab	immunity	historical	Historical targeted ORF analysis supporting file: HpaProteome_Hpc21.Galaxy194_tblastn.tab
+Hpc_AVR_R/From_Joe/Finding_full-length_hits/LOG_finding_full-length_hits_for_Ronny	immunity	historical	Historical targeted ORF analysis supporting file: LOG_finding_full-length_hits_for_Ronny
+Hpc_AVR_R/From_Joe/Finding_full-length_hits/ORFs_for_putative_FL_hits.fasta	immunity	historical	Historical targeted ORF analysis supporting file: ORFs_for_putative_FL_hits.fasta
+Hpc_AVR_R/From_Joe/Finding_full-length_hits/Rgene.HpcReseda.contigConcat_tblastn_all.tab	immunity	historical	Historical targeted ORF analysis supporting file: Rgene.HpcReseda.contigConcat_tblastn_all.tab
+Hpc_AVR_R/From_Joe/Finding_full-length_hits/Rgene_HpcReseda_from_tblastn.fasta	immunity	historical	Historical targeted ORF analysis supporting file: Rgene_HpcReseda_from_tblastn.fasta
+Hpc_AVR_R/From_Joe/Finding_full-length_hits/Rgene_HpcReseda_from_tblastn.tab	immunity	historical	Historical targeted ORF analysis supporting file: Rgene_HpcReseda_from_tblastn.tab
+Hpc_AVR_R/From_Joe/Finding_full-length_hits/extract_orf.pl	immunity	historical	Historical targeted ORF analysis supporting file: extract_orf.pl
+Hpc_AVR_R/From_Joe/Finding_full-length_hits/find_all_full-length_hits.pl	immunity	historical	Historical targeted ORF analysis supporting file: find_all_full-length_hits.pl
+Hpc_AVR_R/From_Joe/Finding_full-length_hits/find_full-length_hits.pl	immunity	historical	Historical targeted ORF analysis supporting file: find_full-length_hits.pl
+Hpc_AVR_R/From_Joe/HpcReseda_pex_noTM_noMito_109453.Unique.fasta	effectors	historical	Historical deduplicated secretome of 24,382 peptide sequences
+Hpc_AVR_R/NLR annotations SK Nov 27 2015/comp28396_c0 RPS4-like.txt	immunity	historical	Historical H21 manual annotation: comp28396_c0 RPS4-like
+Hpc_AVR_R/NLR annotations SK Nov 27 2015/comp32212_c0 RPS2-like.txt	immunity	historical	Historical H21 manual annotation: comp32212_c0 RPS2-like
+Hpc_AVR_R/NLR annotations SK Nov 27 2015/comp36076_c0 RIN4-like.txt	immunity	historical	Historical H21 manual annotation: comp36076_c0 RIN4-like
+Hpc_AVR_R/NLR annotations SK Nov 27 2015/comp36878_c0 BIR1.txt	immunity	historical	Historical H21 manual annotation: comp36878_c0 BIR1 (mislabelled duplicate BAK1 annotation)
+Hpc_AVR_R/NLR annotations SK Nov 27 2015/comp36878_c0_BAK1.txt	immunity	historical	Historical H21 manual annotation: comp36878_c0_BAK1
+Hpc_AVR_R/NLR annotations SK Nov 27 2015/comp37124_c0 FLS2-like.txt	immunity	historical	Historical H21 manual annotation: comp37124_c0 FLS2-like
+Hpc_AVR_R/NLR annotations SK Nov 27 2015/comp37437_c0_EFRlike.txt	immunity	historical	Historical H21 manual annotation: comp37437_c0_EFRlike
+Hpc_AVR_R/NLR annotations SK Nov 27 2015/comp42276_c0 RRS1-like.txt	immunity	historical	Historical H21 manual annotation: comp42276_c0 RRS1-like
+Hpc_AVR_R/NLR annotations SK Nov 27 2015/comp43496_c0 RPP13-like.txt	immunity	historical	Historical H21 manual annotation: comp43496_c0 RPP13-like
+Hpc_AVR_R/NLR annotations SK Nov 27 2015/comp45353_c0 RPP1-like.txt	immunity	historical	Historical H21 manual annotation: comp45353_c0 RPP1-like
+Hpc_AVR_R/NLR annotations SK Nov 27 2015/comp50783_c0 RIPK-like.txt	immunity	historical	Historical H21 manual annotation: comp50783_c0 RIPK-like
+Hpc_AVR_R/NLR annotations SK Nov 27 2015/comp66805_c0 RPM1-like.txt	immunity	historical	Historical H21 manual annotation: comp66805_c0 RPM1-like
+Hpc_AVR_R/RgeneBlast/Rgene.HpcReseda.ORFs.fasta	immunity	historical	Historical targeted ORF analysis supporting file: Rgene.HpcReseda.ORFs.fasta
+Hpc_AVR_R/RgeneBlast/Rgene.HpcReseda.ORFs.tab	immunity	historical	Historical targeted ORF analysis supporting file: Rgene.HpcReseda.ORFs.tab
+Hpc_AVR_R/RgeneBlast/Rgene.HpcReseda.blastScan.txt	immunity	historical	Historical targeted ORF analysis supporting file: Rgene.HpcReseda.blastScan.txt
+Hpc_AVR_R/RgeneBlast/Rgene.HpcReseda.contigConcat_tblastn.txt	immunity	historical	Historical targeted ORF analysis supporting file: Rgene.HpcReseda.contigConcat_tblastn.txt
+Hpc_AVR_R/RgeneBlast/extract_orf.pl	immunity	historical	Historical targeted ORF analysis supporting file: extract_orf.pl
+Hpc_AVR_R/RgeneBlast/find_all_full-length_hits.pl	immunity	historical	Historical targeted ORF analysis supporting file: find_all_full-length_hits.pl
+Hpc_AVR_R/WYcandidates/HpcReseda_pex_noTM_noMito_109453.WYsps.aaAlign.Dayhoff.bt100.pdf	effectors	historical	Historical WY candidate tree or clustering output: HpcReseda_pex_noTM_noMito_109453.WYsps.aaAlign.Dayhoff.bt100.pdf
+Hpc_AVR_R/WYcandidates/HpcReseda_pex_noTM_noMito_109453.WYsps.aaAlign.Dayhoff.bt100.tre	effectors	historical	Historical WY candidate tree or clustering output: HpcReseda_pex_noTM_noMito_109453.WYsps.aaAlign.Dayhoff.bt100.tre
+Hpc_AVR_R/WYcandidates/HpcReseda_pex_noTM_noMito_109453.WYsps.aln	effectors	historical	Historical WY candidate sequence collection/alignment: HpcReseda_pex_noTM_noMito_109453.WYsps.aln
+Hpc_AVR_R/WYcandidates/HpcReseda_pex_noTM_noMito_109453.WYsps.dnd	effectors	historical	Historical WY candidate tree or clustering output: HpcReseda_pex_noTM_noMito_109453.WYsps.dnd
+Hpc_AVR_R/WYcandidates/HpcReseda_pex_noTM_noMito_109453.WYsps.fasta	effectors	historical	Historical WY candidate sequence collection/alignment: HpcReseda_pex_noTM_noMito_109453.WYsps.fasta
+Hpc_AVR_R/WYcandidates/HpcReseda_pex_noTM_noMito_109453.WYsps.ph.tre	effectors	historical	Historical WY candidate tree or clustering output: HpcReseda_pex_noTM_noMito_109453.WYsps.ph.tre
+Hpc_AVR_R/WYcandidates/HpcReseda_pex_noTM_noMito_109453.WYsps.phb.tre	effectors	historical	Historical WY candidate tree or clustering output: HpcReseda_pex_noTM_noMito_109453.WYsps.phb.tre
+Hpc_AVR_R/WYcandidates/WY_Hpa.blast.csv	effectors	historical	Historical WY candidate BLAST annotations: WY_Hpa.blast.csv
+Hpc_AVR_R/WYcandidates/WY_Hpa.blast.xls	effectors	historical	Historical WY candidate BLAST annotations: WY_Hpa.blast.xls
+Hpc_AVR_R/WYcandidates/WYclustering.pdf	effectors	historical	Historical WY candidate tree or clustering output: WYclustering.pdf
+Hpc_AVR_R/infoJOE.txt	immunity	historical	Historical targeted ORF analysis supporting file: infoJOE.txt
+LICENSING.md	documentation	documentation	Proposed licensing scope and outstanding release permissions; private working draft
+README.md	documentation	documentation	Resource overview, archive navigation and validation summary
+REFERENCE_DATA.md	documentation	documentation	Reference sequence provenance, checksums, database reuse policies and outstanding release checks
+REPRODUCIBILITY.md	documentation	documentation	Retrospective analysis commands, software requirements and validated workflow limits
+SRA_accessions.tsv	documentation	documentation	Six samples and SRA accession crosswalk
+VALIDATION.md	documentation	documentation	Completed retrospective analytical audit and trial packaging validation; final release checks pending
+downloads-from-sophien/ORF.OTU.DiffExpressSummary.xlsx	expression	historical	Historical differential expression workbook containing 289 significant ORFs
+proposed_deposition_selection.tsv	documentation	documentation	Original provisional selection record; not the final manifest
+requirements.txt	documentation	documentation	Python dependencies and validation versions
+retrospective_analysis/ATR13_IGV.png	retrospective	retrospective	PNG conversion of historical ATR13 IGV image
+retrospective_analysis/ATR1_CDS_validation.tsv	retrospective	retrospective	ATR1 coding sequence coordinates and stop status (table)
+retrospective_analysis/ATR1_IGV.png	retrospective	retrospective	PNG conversion of historical ATR1 IGV image
+retrospective_analysis/ATR1_candidate_mapping.tsv	retrospective	retrospective	ATR1 candidate sequence and source transcript cross-references (table)
+retrospective_analysis/ATR1_source_transcripts.fasta	retrospective	retrospective	ATR1 validated source transcript sequences (FASTA)
+retrospective_analysis/ATR1_validated_CDS.fasta	retrospective	retrospective	ATR1 validated coding nucleotide sequences (FASTA)
+retrospective_analysis/ATR1like_unique.fasta	retrospective	retrospective	ATR1 distinct candidate protein sequences (FASTA)
+retrospective_analysis/ATR39_candidate_mapping.tsv	retrospective	retrospective	ATR39 candidate sequence and source transcript cross-references (table)
+retrospective_analysis/ATR39_source_transcripts.fasta	retrospective	retrospective	ATR39 validated source transcript sequences (FASTA)
+retrospective_analysis/ATR39_validated_CDS.fasta	retrospective	retrospective	ATR39 validated coding nucleotide sequences (FASTA)
+retrospective_analysis/ATR39like_unique.fasta	retrospective	retrospective	ATR39 distinct candidate protein sequences (FASTA)
+retrospective_analysis/ATR39like_unique_CDS.fasta	retrospective	retrospective	ATR39 distinct coding nucleotide sequences (FASTA)
+retrospective_analysis/BAK1_ORF_mapping.tsv	retrospective	retrospective	BAK1 historical ORF-to-variant mapping (table)
+retrospective_analysis/BAK1_amino_acid_polymorphisms.tsv	retrospective	retrospective	BAK1 variable amino acid alignment positions (table)
+retrospective_analysis/BAK1_nucleotide_variants.fasta	retrospective	retrospective	BAK1 curated nucleotide variants (FASTA)
+retrospective_analysis/BAK1_nucleotide_variants.tsv	retrospective	retrospective	BAK1 curated nucleotide variants (table)
+retrospective_analysis/BAK1_protein_pairwise_identity.tsv	retrospective	retrospective	BAK1 pairwise protein identity statistics (table)
+retrospective_analysis/BAK1_protein_variants.aligned.fasta	retrospective	retrospective	BAK1 six protein variants aligned across 614 positions (FASTA)
+retrospective_analysis/BAK1_protein_variants.fasta	retrospective	retrospective	BAK1 curated protein variants (FASTA)
+retrospective_analysis/BAK1_protein_variants.tsv	retrospective	retrospective	BAK1 curated protein variants (table)
+retrospective_analysis/BAK1_protein_variation.pdf	figures	retrospective	Figure 7: BAK1 protein variation (PDF)
+retrospective_analysis/BAK1_protein_variation.png	figures	retrospective	Figure 7: BAK1 protein variation (PNG)
+retrospective_analysis/BAK1_protein_variation.svg	figures	retrospective	Figure 7: BAK1 protein variation (SVG)
+retrospective_analysis/BAP68897.1.fasta	retrospective	reference	Reference protein used to check historical WY identifier
+retrospective_analysis/DGE_overlap_summary.tsv	retrospective	retrospective	DGE overlap summary; retrospective summary table
+retrospective_analysis/DGE_redundancy.pdf	figures	retrospective	Figure 4: ORF versus cluster expression (PDF)
+retrospective_analysis/DGE_redundancy.png	figures	retrospective	Figure 4: ORF versus cluster expression (PNG)
+retrospective_analysis/DGE_redundancy.svg	figures	retrospective	Figure 4: ORF versus cluster expression (SVG)
+retrospective_analysis/EFR_candidate_mapping.tsv	retrospective	retrospective	EFR candidate sequence and source transcript cross-references (table)
+retrospective_analysis/EFR_protein_pairwise_identity.tsv	retrospective	retrospective	EFR pairwise protein identity statistics (table)
+retrospective_analysis/EFR_protein_window_identity.tsv	retrospective	retrospective	EFR protein identities in reference-coordinate windows (table)
+retrospective_analysis/EFR_source_transcripts.fasta	retrospective	retrospective	EFR validated source transcript sequences (FASTA)
+retrospective_analysis/EFR_validated_CDS.fasta	retrospective	retrospective	EFR validated coding nucleotide sequences (FASTA)
+retrospective_analysis/EFRlike_unique.fasta	retrospective	retrospective	EFR distinct candidate protein sequences (FASTA)
+retrospective_analysis/EFRlike_unique_CDS.fasta	retrospective	retrospective	EFR distinct coding nucleotide sequences (FASTA)
+retrospective_analysis/EFRlike_with_reference.aligned.fasta	retrospective	retrospective	EFR MAFFT alignment of candidate and reference proteins (FASTA)
+retrospective_analysis/EFRlike_with_reference.fasta	retrospective	retrospective	EFR candidate proteins plus reference sequence (FASTA)
+retrospective_analysis/MMseqs2_clustering.log	retrospective	retrospective	Recovered 2026 MMseqs2 execution log, local working-directory prefix sanitised
+retrospective_analysis/NBARC_assembly_comparison.tsv	retrospective	retrospective	Per-sample overlap of NB-ARC sequences between assembly sets
+retrospective_analysis/NBARC_filtered_overlap_summary.tsv	retrospective	retrospective	Pooled overlap of NB-ARC sequences under completeness and stop filters
+retrospective_analysis/NBARC_sequence_mapping.tsv	retrospective	retrospective	NB-ARC sequences linked to historical predictions
+retrospective_analysis/NBARC_unique.fasta	retrospective	retrospective	149 exact distinct NB-ARC peptide sequences
+retrospective_analysis/NBARC_unique_summary.tsv	retrospective	retrospective	Distinct NB-ARC sequence characteristics and representation
+retrospective_analysis/NLR_candidate_transcripts/H21_Alternative_NLR_candidates.fasta	retrospective	retrospective	H21 alternative assembly NLR candidate transcript FASTA; all recovered candidates
+retrospective_analysis/NLR_candidate_transcripts/H21_Alternative_NLR_complete_no_internal_stops.fasta	retrospective	retrospective	H21 alternative assembly NLR candidate transcript FASTA filtered for complete predictions without internal NB-ARC stops
+retrospective_analysis/NLR_candidate_transcripts/H21_Primary_NLR_candidates.fasta	retrospective	retrospective	H21 primary assembly NLR candidate transcript FASTA; all recovered candidates
+retrospective_analysis/NLR_candidate_transcripts/H21_Primary_NLR_complete_no_internal_stops.fasta	retrospective	retrospective	H21 primary assembly NLR candidate transcript FASTA filtered for complete predictions without internal NB-ARC stops
+retrospective_analysis/NLR_candidate_transcripts/H31_Alternative_NLR_candidates.fasta	retrospective	retrospective	H31 alternative assembly NLR candidate transcript FASTA; all recovered candidates
+retrospective_analysis/NLR_candidate_transcripts/H31_Alternative_NLR_complete_no_internal_stops.fasta	retrospective	retrospective	H31 alternative assembly NLR candidate transcript FASTA filtered for complete predictions without internal NB-ARC stops
+retrospective_analysis/NLR_candidate_transcripts/H31_Primary_NLR_candidates.fasta	retrospective	retrospective	H31 primary assembly NLR candidate transcript FASTA; all recovered candidates
+retrospective_analysis/NLR_candidate_transcripts/H31_Primary_NLR_complete_no_internal_stops.fasta	retrospective	retrospective	H31 primary assembly NLR candidate transcript FASTA filtered for complete predictions without internal NB-ARC stops
+retrospective_analysis/NLR_candidate_transcripts/H42_Alternative_NLR_candidates.fasta	retrospective	retrospective	H42 alternative assembly NLR candidate transcript FASTA; all recovered candidates
+retrospective_analysis/NLR_candidate_transcripts/H42_Alternative_NLR_complete_no_internal_stops.fasta	retrospective	retrospective	H42 alternative assembly NLR candidate transcript FASTA filtered for complete predictions without internal NB-ARC stops
+retrospective_analysis/NLR_candidate_transcripts/H42_Primary_NLR_candidates.fasta	retrospective	retrospective	H42 primary assembly NLR candidate transcript FASTA; all recovered candidates
+retrospective_analysis/NLR_candidate_transcripts/H42_Primary_NLR_complete_no_internal_stops.fasta	retrospective	retrospective	H42 primary assembly NLR candidate transcript FASTA filtered for complete predictions without internal NB-ARC stops
+retrospective_analysis/NLR_candidate_transcripts/R13_Alternative_NLR_candidates.fasta	retrospective	retrospective	R13 alternative assembly NLR candidate transcript FASTA; all recovered candidates
+retrospective_analysis/NLR_candidate_transcripts/R13_Alternative_NLR_complete_no_internal_stops.fasta	retrospective	retrospective	R13 alternative assembly NLR candidate transcript FASTA filtered for complete predictions without internal NB-ARC stops
+retrospective_analysis/NLR_candidate_transcripts/R13_Primary_NLR_candidates.fasta	retrospective	retrospective	R13 primary assembly NLR candidate transcript FASTA; all recovered candidates
+retrospective_analysis/NLR_candidate_transcripts/R13_Primary_NLR_complete_no_internal_stops.fasta	retrospective	retrospective	R13 primary assembly NLR candidate transcript FASTA filtered for complete predictions without internal NB-ARC stops
+retrospective_analysis/NLR_candidate_transcripts/R21_Alternative_NLR_candidates.fasta	retrospective	retrospective	R21 alternative assembly NLR candidate transcript FASTA; all recovered candidates
+retrospective_analysis/NLR_candidate_transcripts/R21_Alternative_NLR_complete_no_internal_stops.fasta	retrospective	retrospective	R21 alternative assembly NLR candidate transcript FASTA filtered for complete predictions without internal NB-ARC stops
+retrospective_analysis/NLR_candidate_transcripts/R21_Primary_NLR_candidates.fasta	retrospective	retrospective	R21 primary assembly NLR candidate transcript FASTA; all recovered candidates
+retrospective_analysis/NLR_candidate_transcripts/R21_Primary_NLR_complete_no_internal_stops.fasta	retrospective	retrospective	R21 primary assembly NLR candidate transcript FASTA filtered for complete predictions without internal NB-ARC stops
+retrospective_analysis/NLR_candidate_transcripts/R31_Alternative_NLR_candidates.fasta	retrospective	retrospective	R31 alternative assembly NLR candidate transcript FASTA; all recovered candidates
+retrospective_analysis/NLR_candidate_transcripts/R31_Alternative_NLR_complete_no_internal_stops.fasta	retrospective	retrospective	R31 alternative assembly NLR candidate transcript FASTA filtered for complete predictions without internal NB-ARC stops
+retrospective_analysis/NLR_candidate_transcripts/R31_Primary_NLR_candidates.fasta	retrospective	retrospective	R31 primary assembly NLR candidate transcript FASTA; all recovered candidates
+retrospective_analysis/NLR_candidate_transcripts/R31_Primary_NLR_complete_no_internal_stops.fasta	retrospective	retrospective	R31 primary assembly NLR candidate transcript FASTA filtered for complete predictions without internal NB-ARC stops
+retrospective_analysis/NLR_comparison.pdf	figures	retrospective	Figure 6: NLR assembly complementarity (PDF)
+retrospective_analysis/NLR_comparison.png	figures	retrospective	Figure 6: NLR assembly complementarity (PNG)
+retrospective_analysis/NLR_comparison.svg	figures	retrospective	Figure 6: NLR assembly complementarity (SVG)
+retrospective_analysis/NLR_figure_prediction_summary.tsv	retrospective	retrospective	NLR figure prediction summary; retrospective summary table
+retrospective_analysis/NLR_prediction_summary.tsv	retrospective	retrospective	NLR prediction statistics by sample and assembly
+retrospective_analysis/NLR_predictions_all.tsv	retrospective	retrospective	Combined 2,882 historical NLR prediction records
+retrospective_analysis/NLR_transcript_extraction_summary.tsv	retrospective	retrospective	Requested and recovered NLR transcripts by sample and assembly
+retrospective_analysis/NLR_transcript_mapping.tsv	retrospective	retrospective	Recovered NLR transcript identifiers and source assembly provenance
+retrospective_analysis/ORF_categories.tsv	retrospective	retrospective	Reference association of each of 22,428 ORFs
+retrospective_analysis/ORF_counts.tsv	retrospective	retrospective	Raw HTSeq ORF counts across six samples
+retrospective_analysis/ORF_detection_summary.tsv	retrospective	retrospective	ORF detection summary; retrospective summary table
+retrospective_analysis/ORF_recovery.pdf	figures	retrospective	Figure 2: ORF recovery and detection (PDF)
+retrospective_analysis/ORF_recovery.png	figures	retrospective	Figure 2: ORF recovery and detection (PNG)
+retrospective_analysis/ORF_recovery.svg	figures	retrospective	Figure 2: ORF recovery and detection (SVG)
+retrospective_analysis/ORF_recovery_summary.tsv	retrospective	retrospective	ORF recovery summary; retrospective summary table
+retrospective_analysis/ORF_to_cluster.tsv	retrospective	retrospective	ORF-to-representative membership mapping
+retrospective_analysis/ORF_vs_cluster_DGE.tsv	retrospective	retrospective	Per-ORF comparison of individual, cluster and historical significance
+retrospective_analysis/ORFs_98id_100cov_cluster.reconstructed.tsv	retrospective	reconstructed	Reconstructed headerless MMseqs2 representative/member table; exact membership agreement with recovered original, row order differs
+retrospective_analysis/ORFs_98id_100cov_cluster.tsv	retrospective	retrospective	Recovered original 2026 MMseqs2 headerless representative/member table; 22,428 pairs, 15,932 clusters
+retrospective_analysis/R_sessionInfo.txt	software	documentation	Recorded software environment: R sessionInfo
+retrospective_analysis/R_validation_sessionInfo.txt	software	documentation	Desktop R session information with analytical packages loaded
+retrospective_analysis/Supplementary_Figure_S1.pdf	figures	retrospective	Figure S1: MA and volcano plots (PDF)
+retrospective_analysis/Supplementary_Figure_S1.png	figures	retrospective	Figure S1: MA and volcano plots (PNG)
+retrospective_analysis/Supplementary_Figure_S1.svg	figures	retrospective	Figure S1: MA and volcano plots (SVG)
+retrospective_analysis/WY_all_mapped_hits_summary.tsv	retrospective	retrospective	Unique peptides represented by processed WY HMM hits
+retrospective_analysis/WY_all_vs_all.blastp.tsv	retrospective	retrospective	All-against-all BLASTP alignments for 37 WY candidates
+retrospective_analysis/WY_candidates.pdf	figures	retrospective	Figure 5: WY candidates (PDF)
+retrospective_analysis/WY_candidates.png	figures	retrospective	Figure 5: WY candidates (PNG)
+retrospective_analysis/WY_candidates.svg	figures	retrospective	Figure 5: WY candidates (SVG)
+retrospective_analysis/WY_candidates_integrated.tsv	retrospective	retrospective	WY candidate annotations integrated with historical BLAST records
+retrospective_analysis/WY_candidates_summary.tsv	retrospective	retrospective	Historical 37 WY candidates and mapped sample representation
+retrospective_analysis/WY_figure_recovery_summary.tsv	retrospective	retrospective	WY figure recovery summary; retrospective summary table
+retrospective_analysis/WY_identifier_check.fasta	retrospective	retrospective	Sequence material for historical WY identifier check
+retrospective_analysis/WY_sample_representation_summary.tsv	retrospective	retrospective	WY sample representation summary; retrospective summary table
+retrospective_analysis/WY_sequence_clusters.tsv	retrospective	retrospective	WY connected-component memberships across identity thresholds
+retrospective_analysis/aggregate_cluster_counts.py	scripts	retrospective	Retrospective script: aggregate cluster counts
+retrospective_analysis/analyse_BAK1_polymorphisms.py	scripts	retrospective	Retrospective script: analyse BAK1 polymorphisms
+retrospective_analysis/analyse_EFR_variation.py	scripts	retrospective	Retrospective script: analyse EFR variation
+retrospective_analysis/annotate_cluster_DGE.py	scripts	retrospective	Retrospective script: annotate cluster DGE
+retrospective_analysis/cluster_DGE.R	scripts	retrospective	Retrospective script: cluster DGE
+retrospective_analysis/cluster_DGE_MA.pdf	retrospective	retrospective	Sequence cluster differential expression: preliminary MA plot
+retrospective_analysis/cluster_DGE_all.tsv	retrospective	retrospective	Sequence cluster differential expression: all tested features
+retrospective_analysis/cluster_DGE_all_annotated.tsv	retrospective	retrospective	Sequence cluster differential expression: all tested features with reference annotations
+retrospective_analysis/cluster_DGE_dds.rds	retrospective	retrospective	Sequence cluster differential expression: fitted DESeq2 object
+retrospective_analysis/cluster_DGE_higher.tsv	retrospective	retrospective	Sequence cluster differential expression: significantly higher in infected samples
+retrospective_analysis/cluster_DGE_higher_annotated.tsv	retrospective	retrospective	Sequence cluster differential expression: significantly higher in infected samples with reference annotations
+retrospective_analysis/cluster_DGE_lower.tsv	retrospective	retrospective	Sequence cluster differential expression: significantly lower in infected samples
+retrospective_analysis/cluster_DGE_lower_annotated.tsv	retrospective	retrospective	Sequence cluster differential expression: significantly lower in infected samples with reference annotations
+retrospective_analysis/cluster_DGE_sessionInfo.txt	software	documentation	Recorded software environment: cluster DGE sessionInfo
+retrospective_analysis/cluster_DGE_significant.tsv	retrospective	retrospective	Sequence cluster differential expression: significant features (adjusted P < 0.01)
+retrospective_analysis/cluster_DGE_significant_annotated.tsv	retrospective	retrospective	Sequence cluster differential expression: significant features (adjusted P < 0.01) with reference annotations
+retrospective_analysis/cluster_DGE_volcano.pdf	retrospective	retrospective	Sequence cluster differential expression: preliminary volcano plot
+retrospective_analysis/cluster_WY_candidates.py	scripts	retrospective	Retrospective script: cluster WY candidates
+retrospective_analysis/cluster_annotations.tsv	retrospective	retrospective	Cluster reference associations, sizes and member identifiers
+retrospective_analysis/cluster_counts.tsv	retrospective	retrospective	Raw counts summed by sequence cluster
+retrospective_analysis/compare_NBARC_sequences.py	scripts	retrospective	Retrospective script: compare NBARC sequences
+retrospective_analysis/compare_ORF_cluster_DGE.py	scripts	retrospective	Retrospective script: compare ORF cluster DGE
+retrospective_analysis/expression_validation_inputs.sha256	software	documentation	SHA-256 checksums of 13 expression scripts and inputs verified across computers
+retrospective_analysis/extract_NLR_transcripts.py	scripts	retrospective	Retrospective script: extract NLR transcripts
+retrospective_analysis/historical_vs_retrospective_DGE.tsv	retrospective	retrospective	Comparison of historical and retrospective significant ORFs
+retrospective_analysis/host_DGE.R	scripts	retrospective	Retrospective script: host DGE
+retrospective_analysis/host_DGE_MA.pdf	retrospective	retrospective	Individual ORF differential expression: preliminary MA plot
+retrospective_analysis/host_DGE_all.tsv	retrospective	retrospective	Individual ORF differential expression: all tested features
+retrospective_analysis/host_DGE_all_annotated.tsv	retrospective	retrospective	Individual ORF differential expression: all tested features with reference annotations
+retrospective_analysis/host_DGE_dds.rds	retrospective	retrospective	Individual ORF differential expression: fitted DESeq2 object
+retrospective_analysis/host_DGE_higher.tsv	retrospective	retrospective	Individual ORF differential expression: significantly higher in infected samples
+retrospective_analysis/host_DGE_lower.tsv	retrospective	retrospective	Individual ORF differential expression: significantly lower in infected samples
+retrospective_analysis/host_DGE_sessionInfo.txt	software	documentation	Recorded software environment: host DGE sessionInfo
+retrospective_analysis/host_DGE_significant.tsv	retrospective	retrospective	Individual ORF differential expression: significant features (adjusted P < 0.01)
+retrospective_analysis/host_DGE_significant_annotated.tsv	retrospective	retrospective	Individual ORF differential expression: significant features (adjusted P < 0.01) with reference annotations
+retrospective_analysis/host_DGE_volcano.pdf	retrospective	retrospective	Individual ORF differential expression: preliminary volcano plot
+retrospective_analysis/host_dds.rds	retrospective	retrospective	Filtered host DESeq2 dataset used for expression analysis
+retrospective_analysis/host_expression.pdf	figures	retrospective	Figure 3: PCA and correlations (PDF)
+retrospective_analysis/host_expression.png	figures	retrospective	Figure 3: PCA and correlations (PNG)
+retrospective_analysis/host_expression.svg	figures	retrospective	Figure 3: PCA and correlations (SVG)
+retrospective_analysis/host_expression_PCA.R	scripts	retrospective	Retrospective script: host expression PCA
+retrospective_analysis/host_expression_PCA.pdf	retrospective	retrospective	host expression PCA; retrospective output
+retrospective_analysis/host_expression_PCA.png	retrospective	retrospective	host expression PCA; retrospective output
+retrospective_analysis/host_expression_PCA.tsv	retrospective	retrospective	Sample PCA coordinates
+retrospective_analysis/host_expression_correlation.pdf	retrospective	retrospective	host expression correlation; retrospective output
+retrospective_analysis/host_expression_correlation.tsv	retrospective	retrospective	Pearson correlation matrix for transformed host expression
+retrospective_analysis/host_normalised_counts.tsv	retrospective	retrospective	Normalised host ORF counts
+retrospective_analysis/host_vsd.rds	retrospective	retrospective	Variance-stabilised host expression object
+retrospective_analysis/immunity_ORF_mapping.tsv	retrospective	retrospective	228 historical targeted ORF records mapped to curated sequences
+retrospective_analysis/immunity_ORF_unique_summary.tsv	retrospective	retrospective	Distinct targeted ORF properties and sample representation
+retrospective_analysis/immunity_ORFs_unique.fasta	retrospective	retrospective	95 exact distinct targeted immunity-related nucleotide sequences
+retrospective_analysis/integrate_ATR1.py	scripts	retrospective	Retrospective script: integrate ATR1
+retrospective_analysis/integrate_ATR39.py	scripts	retrospective	Retrospective script: integrate ATR39
+retrospective_analysis/integrate_BAK1.py	scripts	retrospective	Retrospective script: integrate BAK1
+retrospective_analysis/integrate_EFR.py	scripts	retrospective	Retrospective script: integrate EFR
+retrospective_analysis/integrate_WY_annotations.py	scripts	retrospective	Retrospective script: integrate WY annotations
+retrospective_analysis/integrate_immunity_ORFs.py	scripts	retrospective	Retrospective script: integrate immunity ORFs
+retrospective_analysis/integrate_manual_annotations.py	scripts	retrospective	Retrospective script: integrate manual annotations
+retrospective_analysis/manual_immunity_annotations.tsv	retrospective	retrospective	11 curated historical manual immunity annotations
+retrospective_analysis/manual_immunity_transcripts.fasta	retrospective	retrospective	12 source transcripts associated with manual annotations
+retrospective_analysis/mmseqs/ORFs_98id_100cov_all_seqs.fasta	retrospective	retrospective	MMseqs2 grouped cluster sequence output
+retrospective_analysis/mmseqs/ORFs_98id_100cov_rep_seq.fasta	retrospective	retrospective	MMseqs2 representative sequences
+retrospective_analysis/mmseqs/clustering.log	retrospective	retrospective	Recorded MMseqs2 execution log; historical working path may no longer exist
+retrospective_analysis/plot_BAK1_variation.py	scripts	retrospective	Retrospective script: plot BAK1 variation
+retrospective_analysis/plot_DGE_redundancy.py	scripts	retrospective	Retrospective script: plot DGE redundancy
+retrospective_analysis/plot_NLR_comparison.py	scripts	retrospective	Retrospective script: plot NLR comparison
+retrospective_analysis/plot_ORF_recovery.py	scripts	retrospective	Retrospective script: plot ORF recovery
+retrospective_analysis/plot_Supplementary_Figure_S1.py	scripts	retrospective	Retrospective script: plot Supplementary Figure S1
+retrospective_analysis/plot_WY_candidates.py	scripts	retrospective	Retrospective script: plot WY candidates
+retrospective_analysis/plot_host_expression.py	scripts	retrospective	Retrospective script: plot host expression
+retrospective_analysis/plot_workflow.py	scripts	retrospective	Retrospective script: plot workflow
+retrospective_analysis/psbA_ORFs.fasta	retrospective	retrospective	Two near-identical psbA ORF nucleotide sequences
+retrospective_analysis/psbA_count_summary.tsv	retrospective	retrospective	Individual and summed psbA counts by sample
+retrospective_analysis/python_conda_packages.txt	software	documentation	Recorded software environment: python conda packages
+retrospective_analysis/python_expression_validation_conda_packages.txt	software	documentation	Desktop expression validation Conda package inventory
+retrospective_analysis/python_expression_validation_pip_freeze.txt	software	documentation	Desktop expression validation pip package inventory
+retrospective_analysis/python_pip_freeze.txt	software	documentation	Recorded software environment: python pip freeze
+retrospective_analysis/python_validation_conda_packages.txt	software	documentation	Validation software environment: python validation conda packages
+retrospective_analysis/python_validation_pip_freeze.txt	software	documentation	Validation software environment: python validation pip freeze
+retrospective_analysis/reconstruct_secretome.py	scripts	retrospective	Retrospective script: reconstruct secretome
+retrospective_analysis/sample_metadata.tsv	retrospective	retrospective	Six sample identifiers and infection conditions
+retrospective_analysis/secretome_peptide_mapping.tsv	retrospective	retrospective	Mapping of 109,453 historical peptide records to distinct sequences
+retrospective_analysis/secretome_unique_summary.tsv	retrospective	retrospective	Summary of 24,382 distinct secretome peptides and sample representation
+retrospective_analysis/summarise_NLR_predictions.py	scripts	retrospective	Retrospective script: summarise NLR predictions
+retrospective_analysis/validate_ATR1_sequences.py	scripts	retrospective	Retrospective script: validate ATR1 sequences
+retrospective_analysis/workflow.pdf	figures	retrospective	Figure 1: project workflow (PDF)
+retrospective_analysis/workflow.png	figures	retrospective	Figure 1: project workflow (PNG)
+retrospective_analysis/workflow.svg	figures	retrospective	Figure 1: project workflow (SVG)

@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.rds
+
+# Editors and temporary files
+*.bak
+*.tmp
+*~
+
+# Raw sequencing and mapping data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.cram
+
+# Large archives
+*.tar
+*.tar.gz
+*.zip
+
+# Local analysis and packaging directories
+Zenodo_staging/
+Zenodo_testing/
+Zenodo_packages/
+mmseqs_work/

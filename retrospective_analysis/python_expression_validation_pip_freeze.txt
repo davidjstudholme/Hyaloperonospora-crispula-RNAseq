@@ -1,0 +1,7 @@
+biopython @ file:///Users/runner/miniforge3/conda-bld/biopython_1774882314509/work
+et_xmlfile @ file:///home/conda/feedstock_root/build_artifacts/et_xmlfile_1733749653422/work
+numpy @ file:///Users/runner/miniforge3/conda-bld/bld/rattler-build_numpy_1783206312/work/dist/numpy-2.5.1-cp312-cp312-macosx_11_0_x86_64.whl#sha256=06660823c1118780ac2241276694ab952fa5ddc5bb37bfefb425544cceb7a0fb
+openpyxl @ file:///Users/runner/miniforge3/conda-bld/openpyxl_1794943906651/work
+packaging @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_packaging_1777103621/work
+setuptools==83.0.0
+wheel==0.47.0

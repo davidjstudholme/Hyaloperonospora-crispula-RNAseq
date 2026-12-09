@@ -1,0 +1,19 @@
+biopython @ file:///Users/runner/miniforge3/conda-bld/biopython_1794908137111/work
+contourpy @ file:///Users/runner/miniforge3/conda-bld/bld/rattler-build_contourpy_h4986dd6_1796289302/work
+cycler @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_cycler_1764466758/work
+et_xmlfile @ file:///home/conda/feedstock_root/build_artifacts/et_xmlfile_1733749653422/work
+fonttools @ file:///Users/runner/miniforge3/conda-bld/bld/rattler-build_fonttools_hbb77c16_1796331826/work
+kiwisolver @ file:///Users/runner/miniforge3/conda-bld/bld/rattler-build_kiwisolver_h4986dd6_1796311619/work
+matplotlib==3.11.2
+munkres==1.1.4
+numpy @ file:///Users/runner/miniforge3/conda-bld/bld/rattler-build_numpy_h3699dd1_1794816454/work/dist/numpy-2.5.5-cp315-cp315-macosx_11_0_arm64.whl#sha256=eb6ad823c6c92ae85de33ca248f712c2004bd4358c96a1cc26fa9c3038c78bd1
+openpyxl @ file:///Users/runner/miniforge3/conda-bld/openpyxl_1794943797198/work
+packaging @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_packaging_hc364b38_1795582404/work
+pandas @ file:///Users/runner/miniforge3/conda-bld/bld/rattler-build_pandas_h5f8bc4d_1796487931/work
+pillow @ file:///Users/runner/miniforge3/conda-bld/bld/rattler-build_pillow_hf1d0323_1795208415/work
+pyparsing @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pyparsing_1790063282/work
+python-dateutil @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_python-dateutil_h5ded981_1793535232/work
+scipy @ file:///Users/runner/miniforge3/conda-bld/bld/rattler-build_scipy-split_1796435967/work/dist/scipy-1.18.1-cp315-cp315-macosx_11_0_arm64.whl#sha256=61fc6fbc42f04a7ecb0db61795354f985ba9bec6ab7f216101b9b2d4aae0c1b1
+tornado @ file:///Users/runner/miniforge3/conda-bld/bld/rattler-build_tornado_h4a77b07_1796286651/work
+tzdata @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_python-tzdata_h5ded981_1793205938/work
+xlrd @ file:///home/conda/feedstock_root/build_artifacts/xlrd_1756170038895/work

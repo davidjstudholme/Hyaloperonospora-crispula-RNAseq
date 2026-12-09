@@ -1,0 +1,7 @@
+Sequence1	Sequence2	IdenticalResidues	Substitutions	GapPositions	OverlappingResidues	IdentityPctExcludingGaps	IdentityPctIncludingGaps
+AT5G20480.1	EFRlike_1	305	657	95	962	31.7048	28.8553
+AT5G20480.1	EFRlike_2	290	590	164	880	32.9545	27.7778
+AT5G20480.1	EFRlike_3	454	523	68	977	46.4688	43.445
+EFRlike_1	EFRlike_2	824	69	95	893	92.2732	83.4008
+EFRlike_1	EFRlike_3	319	643	55	962	33.1601	31.3668
+EFRlike_2	EFRlike_3	299	575	136	874	34.2105	29.604
