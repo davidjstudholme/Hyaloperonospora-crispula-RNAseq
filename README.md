@@ -86,7 +86,9 @@ See also [sample metadata](retrospective_analysis/sample_metadata.tsv) and the [
 
 ### Curated processed datasets
 
-**Zenodo DOI: pending.** The planned deposit includes transcriptome assemblies, historical analytical outputs, retrospective datasets and scripts, publication figures in PNG/PDF/SVG formats, and historical BLAST outputs. The current working inventory comprises 421 payload files (approximately 4.77 GB uncompressed), subject to final release review.
+Reserved dataset DOI: [10.5281/zenodo.25011550](https://doi.org/10.5281/zenodo.25011550). Reserved companion manuscript DOI: [10.5281/zenodo.25011607](https://doi.org/10.5281/zenodo.25011607). Both records are unpublished; DOI resolution and public access are expected upon publication. The [companion GitHub repository](https://github.com/davidjstudholme/Hyaloperonospora-crispula-RNAseq) is currently private.
+
+ The planned deposit includes transcriptome assemblies, historical analytical outputs, retrospective datasets and scripts, publication figures in PNG/PDF/SVG formats, and historical BLAST outputs. The current working inventory comprises 421 payload files (approximately 4.77 GB uncompressed), subject to final release review.
 
 The [manifest](MANIFEST.tsv) describes the **full staged data resource**, not the contents of this GitHub repository. See the [data resource guide](DATA_RESOURCE_GUIDE.md) for directory structure, planned archives and extraction instructions.
 
@@ -104,7 +106,10 @@ All 29 retrospective scripts were successfully executed during validation of the
 - 93 distinct regenerated outputs were byte-identical to their archived counterparts.
 - Three aggregation tables were content-equivalent after normalising row and member order.
 - All 22,428 representative/member pairs in the recovered original MMseqs2 membership table matched the reconstructed table, ignoring row order.
-- All eight publication PNGs matched, including repeat regeneration of Figures 3, 4 and S1 after upstream expression analysis.
+- All eight original publication PNGs matched, including repeat regeneration of Figures 3, 4 and S1 after upstream expression analysis.
+
+The original validation included eight byte-identical PNGs. On 9 December 2026, Figure 5 panel C was relabelled to reflect BLASTP reference proteins from multiple oomycete species and regenerated in PNG, PDF and SVG formats on the desktop using Matplotlib 3.11.2. Numerical summaries agreed with the earlier results; the revised PNG was visually inspected. The byte-identical result for Figure 5 refers to its previous version, not the revised figure.
+
 - Two additional expression tables were checked for integrity only.
 
 These tests do not establish exact reconstruction of the complete 2015 workflow from raw reads. Some historical software versions, parameters and intermediate files were not recovered. See [VALIDATION.md](VALIDATION.md) for the scope and limitations of the checks.
@@ -125,6 +130,6 @@ To rerun analyses, extract the relevant data archives into a common resource roo
 
 ## Citation and licensing
 
-Please cite the accompanying manuscript and Zenodo record once available, and cite NCBI BioProject PRJNA1536984 for the raw sequencing reads. Formal citation metadata will be added before public release.
+Upon publication, please cite the accompanying manuscript (DOI 10.5281/zenodo.25011607) and dataset (DOI 10.5281/zenodo.25011550), and cite NCBI BioProject PRJNA1536984 for the raw sequencing reads. Formal citation metadata will be added before public release.
 
 The proposed licensing framework is CC BY 4.0 for eligible research data, figures and documentation, and MIT for eligible code, subject to rights-holder approval. Third-party reference material and historical scripts remain subject to their applicable original terms and permissions. No blanket licence or public redistribution permission is granted by this pre-release README. See [LICENSING.md](LICENSING.md) and [REFERENCE_DATA.md](REFERENCE_DATA.md).

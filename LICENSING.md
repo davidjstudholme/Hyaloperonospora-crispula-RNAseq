@@ -4,6 +4,8 @@
 
 Resource: RNA-seq resource for the *Hyaloperonospora crispula–Reseda luteola* pathosystem. Final author list, copyright holders, institutional approvals and citation are pending.
 
+Reserved dataset DOI: [10.5281/zenodo.25011550](https://doi.org/10.5281/zenodo.25011550). Reserved companion manuscript DOI: [10.5281/zenodo.25011607](https://doi.org/10.5281/zenodo.25011607). Both records are unpublished; DOI resolution and public access are expected upon publication. The [companion GitHub repository](https://github.com/davidjstudholme/Hyaloperonospora-crispula-RNAseq) is currently private.
+
 ## Proposed allocation of licences
 
 | Material | Proposed licence or treatment | Status |
@@ -32,7 +34,7 @@ Proposed standard licence texts: [MIT](https://opensource.org/license/mit) and [
 
 ## Repository implementation
 
-The private GitHub repository should contain only reviewed code, documentation, packaging tools and selected small study-derived outputs. Keep historical datasets and large archives in local staging until release approval. Do not enable a public release or automatic Zenodo software archiving before approval. Use explicit file/path-level licence scope for the final GitHub repository and Zenodo dataset; a root MIT notice must not imply that all data or third-party files are MIT-licensed.
+The private GitHub repository should contain only reviewed code, documentation, packaging tools and selected small study-derived outputs. Keep historical datasets and large archives in local staging unless institutional and rights-holder arrangements permit private draft upload or review. Public release requires approval. Do not enable a public release or automatic Zenodo software archiving before approval. Use explicit file/path-level licence scope for the final GitHub repository and Zenodo dataset; a root MIT notice must not imply that all data or third-party files are MIT-licensed.
 
 Zenodo supports multiple licences and custom rights statements ([licensing guidance](https://help.zenodo.org/docs/deposit/describe-records/licenses/)); its [policies](https://about.zenodo.org/policies/) require a licence for publicly available files. At release, choose metadata consistent with the approved scope and explain exceptions clearly. Do not treat a draft rights statement as a licence for unresolved files.
 
