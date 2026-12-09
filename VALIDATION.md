@@ -87,3 +87,20 @@ Before the six additional provenance and validation files and the present docume
 ## Limits
 
 These tests demonstrate reproducibility of selected retrospective outputs from recovered processed inputs on the two tested environments. They do not establish biological sample independence, candidate function, organism assignment, exact reproduction of 2015 assembly/mapping/prediction settings, cross-platform byte identity, or complete end-to-end reproducibility from raw reads. Redistribution review and final archive integrity checks remain separate release tasks.
+
+## Post-validation amendment: Figure 5 (9 December 2026)
+
+Following manuscript figure review, the panel C title in
+plot_WY_candidates.py was changed to "Historical BLASTP
+reference protein comparisons", reflecting the inclusion
+of reference proteins from multiple oomycete species.
+
+The revised script was executed successfully on the desktop
+Mac using Matplotlib 3.11.2, regenerating the PNG, PDF and
+SVG versions of Figure 5. The reported numerical summaries
+agreed with the previously validated results, and the
+revised PNG was visually inspected.
+
+The amendment did not change the analytical calculations.
+The earlier byte-identical regeneration results refer to
+the figure version preceding this amendment.

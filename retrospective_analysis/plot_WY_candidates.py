@@ -495,8 +495,7 @@ axC.set_xlabel("BLASTP query coverage (%)")
 axC.set_ylabel("Amino acid identity (%)")
 
 axC.set_title(
-    r"C   Historical BLASTP comparisons with "
-    r"$H.\ arabidopsidis$ proteins",
+    "C   Historical BLASTP reference protein comparisons",
     loc="left"
 )
 
