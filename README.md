@@ -118,6 +118,8 @@ To rerun analyses, extract the relevant data archives into a common resource roo
 
 ## Documentation
 
+For internal continuation, see the [private release checkpoint](RELEASE_CHECKPOINT.md), including a read-pair accounting summary and outstanding release gates. Public redistribution remains pending approval.
+
 | Document | Contents |
 |---|---|
 | [Data resource guide](DATA_RESOURCE_GUIDE.md) | Detailed dataset inventory, directory structure and archive guide |
